@@ -1,0 +1,2 @@
+# hayat
+hayat çok garip
